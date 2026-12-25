@@ -50,6 +50,7 @@ class MainActivity : ComponentActivity() {
         insetsController.hide(WindowInsetsCompat.Type.systemBars())
 
         val app = application as DualIptvApp
+        if (savedInstanceState == null) app.updateManager.onAppOpened()
 
         // TVs stay on for days: while visible, re-check hourly for playlists / guide feeds that are due.
         // The refresh itself runs in the app scope so leaving the app never cancels it halfway.

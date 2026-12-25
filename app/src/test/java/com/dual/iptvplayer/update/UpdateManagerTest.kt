@@ -77,11 +77,15 @@ class UpdateManagerTest {
     }
 
     @Test
-    fun `a new version is offered, and after Más tarde only when asked`() {
-        assertTrue(manager("1.0.39").apply { checked() }.apply { snooze() }.state.value.available != null)
-        val next = manager("1.0.39")
-        assertFalse(next.checked().isPromptVisible)
-        assertTrue(next.checked(isManual = true).isPromptVisible)
+    fun `after Más tarde it is offered again when asked or when the app is opened`() {
+        val manager = manager("1.0.39")
+        assertTrue(manager.checked().isPromptVisible)
+        manager.snooze()
+        assertFalse(manager.checked().isPromptVisible) // the hourly check while watching
+        assertTrue(manager.checked(isManual = true).isPromptVisible)
+        manager.snooze()
+        manager.onAppOpened()
+        assertTrue(manager.checked().isPromptVisible)
     }
 
     @Test

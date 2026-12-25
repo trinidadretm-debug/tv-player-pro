@@ -57,7 +57,6 @@ class UpdateManager(
         .readTimeout(30, TimeUnit.SECONDS)
         .build()
 ) {
-    private val prefs = context.getSharedPreferences("app_update", Context.MODE_PRIVATE)
     private val folder = File(context.cacheDir, "updates")
 
     private val _state = MutableStateFlow(UpdateState())
@@ -66,6 +65,7 @@ class UpdateManager(
     private var checkJob: Job? = null
     private var downloadJob: Job? = null
     @Volatile private var isInstallPending = false
+    @Volatile private var snoozedVersion: String? = null
 
     /** [isManual]: asked from the settings, so it always answers. The automatic one only speaks when there is something new */
     fun check(isManual: Boolean = false) {
@@ -79,7 +79,7 @@ class UpdateManager(
                     it.copy(
                         available = update,
                         apk = it.apk.takeIf { _ -> update == it.available },
-                        isPromptVisible = update != null && (isManual || it.isPromptVisible || !isSnoozed(update)),
+                        isPromptVisible = update != null && (isManual || it.isPromptVisible || update.version != snoozedVersion),
                         message = if (update == null && isManual) "Ya tienes la última versión." else null
                     )
                 }
@@ -93,19 +93,17 @@ class UpdateManager(
         }
     }
 
-    /** "Más tarde": the same version is not offered again until tomorrow */
-    fun snooze() {
-        downloadJob?.cancel()
-        _state.value.available?.let {
-            prefs.edit().putString(KEY_VERSION, it.version).putLong(KEY_UNTIL, System.currentTimeMillis() + SNOOZE_MS).apply()
-        }
-        _state.update { it.copy(isPromptVisible = false, message = null) }
+    /** The app was opened by the user: a version left for later is offered again */
+    fun onAppOpened() {
+        snoozedVersion = null
     }
 
-    private fun isSnoozed(update: AppUpdate): Boolean =
-        prefs.getString(KEY_VERSION, null) == update.version &&
-            // A clock set back must not silence it for longer than a day
-            prefs.getLong(KEY_UNTIL, 0) - System.currentTimeMillis() in 1..SNOOZE_MS
+    /** "Más tarde": not offered again until the app is next opened */
+    fun snooze() {
+        downloadJob?.cancel()
+        snoozedVersion = _state.value.available?.version
+        _state.update { it.copy(isPromptVisible = false, message = null) }
+    }
 
     fun download() {
         val update = _state.value.available ?: return
@@ -221,9 +219,6 @@ class UpdateManager(
 
     companion object {
         const val LATEST_RELEASE_URL = "https://api.github.com/repos/trinidadretm-debug/tv-player-pro/releases/latest"
-        private const val KEY_VERSION = "snoozed_version"
-        private const val KEY_UNTIL = "snoozed_until"
-        private const val SNOOZE_MS = 24 * 60 * 60 * 1000L
 
         /** null when the release has no APK attached (yet) */
         fun parseRelease(json: String): AppUpdate? {
