@@ -33,6 +33,8 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import java.util.concurrent.Executors
+import java.util.concurrent.ThreadPoolExecutor
 
 @OptIn(ExperimentalTestApi::class, ExperimentalComposeUiApi::class)
 @RunWith(RobolectricTestRunner::class)
@@ -44,7 +46,9 @@ class RemoteControlTest {
 
     private fun viewModel(): PlayerViewModel {
         val context = ApplicationProvider.getApplicationContext<Application>()
-        val database = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).allowMainThreadQueries().build()
+        val queries = Executors.newFixedThreadPool(4) as ThreadPoolExecutor
+        val database = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java)
+            .allowMainThreadQueries().setQueryExecutor(queries).build()
         val repository = ChannelRepository(database.channelDao(), database.favoriteDao(), database.historyDao())
         val viewModel = PlayerViewModel(
             context,
@@ -55,6 +59,13 @@ class RemoteControlTest {
         cleanUp += {
             androidx.lifecycle.ViewModelStore().apply { put("vm", viewModel) }.clear()
             kotlinx.coroutines.runBlocking { repository.close() }
+            // Cancelling does not stop a query already running: closing under it fails in the next test
+            val limit = System.currentTimeMillis() + 5_000
+            var idleChecks = 0
+            while (idleChecks < 3 && System.currentTimeMillis() < limit) {
+                idleChecks = if (queries.activeCount == 0 && queries.queue.isEmpty()) idleChecks + 1 else 0
+                Thread.sleep(10)
+            }
             database.close()
         }
         return viewModel
