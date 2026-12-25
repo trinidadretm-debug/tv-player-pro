@@ -415,6 +415,16 @@ fun ChannelOverlayOsd(
                             fontSize = 11.sp,
                             iconSize = 14.dp
                         )
+                        if (uiState.sourceCount > 1) TvButton(
+                            text = "Fuente ${uiState.sourceNumber}/${uiState.sourceCount}",
+                            icon = Icons.Default.SwapHoriz,
+                            onClick = { viewModel.cycleSource() },
+                            isPrimary = false,
+                            horizontalPadding = 8.dp,
+                            verticalPadding = 4.dp,
+                            fontSize = 11.sp,
+                            iconSize = 14.dp
+                        )
                         TvButton(
                             text = "Más",
                             icon = Icons.Default.Tune,

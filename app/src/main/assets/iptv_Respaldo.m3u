@@ -2975,3 +2975,13 @@ https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 http://168.196.127.137:6001/play/a03k/index.m3u8
 #EXTINF:-1 tvg-id="ColorVision.do@SD" group-title="República Dominicana",Color Vision
 https://canalesdominicanos.live/s.php?c=009&f=stream.m3u8
+#EXTINF:-1 tvg-id="TeleAntillas.dr" group-title="República Dominicana",Teleantillas
+http://181.119.215.61:8000/play/a04v/index.m3u8
+#EXTINF:-1 tvg-id="TeleAntillas.dr" group-title="República Dominicana",Teleantillas
+http://167.250.223.26:9998/play/a00u/index.m3u8
+#EXTINF:-1 tvg-id="TeleAntillas.dr" group-title="República Dominicana",Teleantillas
+http://200.59.191.177:8000/play/a0mi/index.m3u8
+#EXTINF:-1 tvg-id="TeleAntillas.dr" group-title="República Dominicana",Teleantillas
+http://201.207.54.159:8000/play/a0dg/index.m3u8
+#EXTINF:-1 tvg-id="TeleAntillas.dr" group-title="República Dominicana",Teleantillas
+https://canalesdominicanos.live/s.php?c=010&f=stream.m3u8
