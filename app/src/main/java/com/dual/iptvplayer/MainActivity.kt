@@ -17,6 +17,7 @@ import com.dual.iptvplayer.navigation.AppNavHost
 import com.dual.iptvplayer.player.PlayerViewModel
 import com.dual.iptvplayer.ui.theme.DualIPTVPlayerTheme
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
@@ -57,7 +58,6 @@ class MainActivity : ComponentActivity() {
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
                 while (true) {
-                    app.updateManager.check()
                     delay(REFRESH_CHECK_INTERVAL_MS)
                     app.applicationScope.launch {
                         try {
@@ -65,6 +65,24 @@ class MainActivity : ComponentActivity() {
                         } catch (e: Exception) {
                             e.printStackTrace()
                         }
+                    }
+                }
+            }
+        }
+
+        // Without connection yet (TV just turned on) it tries again soon, less and less often
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                var retry = UPDATE_RETRY_MS
+                while (true) {
+                    app.updateManager.check()
+                    app.updateManager.state.first { !it.isChecking }
+                    if (app.updateManager.hasCheckFailed) {
+                        delay(retry)
+                        retry = (retry * 2).coerceAtMost(REFRESH_CHECK_INTERVAL_MS)
+                    } else {
+                        retry = UPDATE_RETRY_MS
+                        delay(REFRESH_CHECK_INTERVAL_MS)
                     }
                 }
             }
@@ -117,6 +135,7 @@ class MainActivity : ComponentActivity() {
     }
 
     private companion object {
+        const val UPDATE_RETRY_MS = 15 * 1000L
         const val REFRESH_CHECK_INTERVAL_MS = 60 * 60 * 1000L
     }
 }

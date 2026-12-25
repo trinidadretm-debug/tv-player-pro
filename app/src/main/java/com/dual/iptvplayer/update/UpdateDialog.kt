@@ -21,6 +21,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.DialogProperties
 import com.dual.iptvplayer.BuildConfig
 import com.dual.iptvplayer.MainActivity
 import com.dual.iptvplayer.ui.components.TvButton
@@ -55,6 +56,8 @@ fun UpdateDialog(manager: UpdateManager) {
 
     AlertDialog(
         onDismissRequest = manager::snooze,
+        // A stray click or touch outside must not count as "Más tarde"
+        properties = DialogProperties(dismissOnClickOutside = false),
         containerColor = TvSurfaceElevated,
         title = { Text("Nueva versión ${update.version}", color = TvTextPrimary, fontWeight = FontWeight.Bold, fontSize = 20.sp) },
         text = {

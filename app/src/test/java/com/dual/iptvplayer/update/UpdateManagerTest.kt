@@ -94,7 +94,12 @@ class UpdateManagerTest {
         assertEquals("Ya tienes la última versión.", manager("1.0.40").checked(isManual = true).message)
         status = 500
         assertEquals(UpdateState(), manager("1.0.39").checked())
-        assertTrue(manager("1.0.39").checked(isManual = true).message!!.startsWith("No se pudo consultar"))
+        val offline = manager("1.0.39")
+        assertTrue(offline.checked(isManual = true).message!!.startsWith("No se pudo consultar"))
+        assertTrue(offline.hasCheckFailed)
+        status = 200
+        assertTrue(offline.checked().isPromptVisible)
+        assertFalse(offline.hasCheckFailed)
     }
 
     @Test

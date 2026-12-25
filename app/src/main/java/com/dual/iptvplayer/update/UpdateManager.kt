@@ -62,6 +62,10 @@ class UpdateManager(
     private val _state = MutableStateFlow(UpdateState())
     val state: StateFlow<UpdateState> = _state.asStateFlow()
 
+    /** The last check got no answer: worth trying again soon */
+    @Volatile var hasCheckFailed = false
+        private set
+
     private var checkJob: Job? = null
     private var downloadJob: Job? = null
     @Volatile private var isInstallPending = false
@@ -74,6 +78,7 @@ class UpdateManager(
         checkJob = scope.launch(Dispatchers.IO) {
             try {
                 val update = fetchLatest()?.takeIf { isNewer(it.version, installedVersion) }
+                hasCheckFailed = false
                 if (update == null) folder.deleteRecursively() // the APK of the version already installed
                 _state.update {
                     it.copy(
@@ -86,6 +91,7 @@ class UpdateManager(
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
+                hasCheckFailed = true
                 if (isManual) _state.update { it.copy(message = "No se pudo consultar GitHub. Comprueba la conexión a Internet.") }
             } finally {
                 _state.update { it.copy(isChecking = false) }
