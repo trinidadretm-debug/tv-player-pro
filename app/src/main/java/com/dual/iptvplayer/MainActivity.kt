@@ -56,6 +56,7 @@ class MainActivity : ComponentActivity() {
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
                 while (true) {
+                    app.updateManager.check()
                     delay(REFRESH_CHECK_INTERVAL_MS)
                     app.applicationScope.launch {
                         try {
@@ -76,7 +77,8 @@ class MainActivity : ComponentActivity() {
                     channelRepository = app.channelRepository,
                     epgRepository = app.epgRepository,
                     settingsRepository = app.settingsRepository,
-                    database = app.database
+                    database = app.database,
+                    updateManager = app.updateManager
                 )
             }
         }
@@ -91,6 +93,11 @@ class MainActivity : ComponentActivity() {
             isPickingFile = false
             playerViewModel.resumeAfterFilePicker()
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        isPickingFile = false // a dialog over the app (the installer) never stopped it
     }
 
     // No stop in onPause: transient overlays (Alexa / Google Assistant, notifications)

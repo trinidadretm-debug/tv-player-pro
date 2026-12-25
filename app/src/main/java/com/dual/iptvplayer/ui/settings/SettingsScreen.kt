@@ -28,6 +28,7 @@ import com.dual.iptvplayer.ui.components.PinDialog
 import com.dual.iptvplayer.ui.components.TvButton
 import com.dual.iptvplayer.ui.components.TvFocusableCard
 import com.dual.iptvplayer.ui.theme.*
+import com.dual.iptvplayer.update.UpdateState
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
 
@@ -49,6 +50,8 @@ fun SettingsScreen(
     val checker = (context.applicationContext as? DualIptvApp)?.healthChecker
     val checkState by (checker?.state ?: remember { MutableStateFlow(HealthCheckState()) }).collectAsState()
     var parentalStep by remember { mutableStateOf<ParentalStep?>(null) }
+    val updateManager = (context.applicationContext as? DualIptvApp)?.updateManager
+    val updateState by (updateManager?.state ?: remember { MutableStateFlow(UpdateState()) }).collectAsState()
     val backup = channelRepository?.let { repo -> rememberFavoritesBackup(repo) { infoMessage = it } }
 
     if (library != null) {
@@ -214,6 +217,15 @@ fun SettingsScreen(
                 item {
                     Spacer(modifier = Modifier.height(8.dp))
                     SettingsSectionTitle("SISTEMA")
+                }
+                if (updateManager != null) item {
+                    val available = updateState.available
+                    SettingsActionItem(
+                        title = if (available != null) "Actualizar a la versión ${available.version}" else "Buscar actualizaciones",
+                        subtitle = updateState.message ?: "Tienes la versión ${BuildConfig.VERSION_NAME}. La app también lo comprueba sola al abrirse",
+                        buttonText = if (updateState.isChecking) "Buscando..." else if (available != null) "Actualizar" else "Buscar",
+                        onClick = { updateManager.check(isManual = true) }
+                    )
                 }
                 item {
                     SettingsActionItem(

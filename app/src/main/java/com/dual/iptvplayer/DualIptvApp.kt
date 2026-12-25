@@ -17,6 +17,7 @@ import coil.imageLoader
 import com.dual.iptvplayer.epg.EpgSyncManager
 import com.dual.iptvplayer.player.ChannelHealthChecker
 import com.dual.iptvplayer.playlist.PlaylistSyncManager
+import com.dual.iptvplayer.update.UpdateManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -51,6 +52,8 @@ class DualIptvApp : Application(), ImageLoaderFactory {
     }
 
     val healthChecker by lazy { ChannelHealthChecker(this, channelRepository, applicationScope) }
+
+    val updateManager by lazy { UpdateManager(this, applicationScope) }
 
     private val refreshMutex = Mutex()
 

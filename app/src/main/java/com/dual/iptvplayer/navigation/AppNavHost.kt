@@ -13,6 +13,7 @@ import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.dual.iptvplayer.data.database.AppDatabase
 import com.dual.iptvplayer.data.repository.ChannelRepository
@@ -25,6 +26,8 @@ import com.dual.iptvplayer.ui.live.LiveTvScreen
 import com.dual.iptvplayer.ui.live.SleepWarning
 import com.dual.iptvplayer.ui.splash.SplashScreen
 import com.dual.iptvplayer.ui.vod.VodPlayerScreen
+import com.dual.iptvplayer.update.UpdateDialog
+import com.dual.iptvplayer.update.UpdateManager
 
 @Composable
 fun AppNavHost(
@@ -34,6 +37,7 @@ fun AppNavHost(
     epgRepository: EpgRepository,
     settingsRepository: SettingsRepository,
     database: AppDatabase,
+    updateManager: UpdateManager? = null,
     modifier: Modifier = Modifier,
     navController: NavHostController = rememberNavController()
 ) {
@@ -123,6 +127,12 @@ fun AppNavHost(
                     }
                 )
             }
+        }
+        // Never over the loading screen nor in the middle of a movie
+        val screen by navController.currentBackStackEntryAsState()
+        val route = screen?.destination?.route
+        if (updateManager != null && !sleepState.isSleepWarningVisible && (route == Screen.Dashboard.route || route == Screen.LiveTv.route)) {
+            UpdateDialog(updateManager)
         }
         if (sleepState.isSleepWarningVisible) SleepWarning(Modifier.align(Alignment.Center))
     }

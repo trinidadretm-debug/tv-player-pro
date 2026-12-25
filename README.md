@@ -42,11 +42,13 @@ Reproductor de TV en vivo para **Android TV, Google TV, Fire TV y TV Box**, hech
 1. Descarga el APK de la [última versión](https://github.com/trinidadretm-debug/tv-player-pro/releases/latest).
 2. Ábrelo en el televisor y acepta instalar aplicaciones de origen desconocido.
 
+Desde la versión 1.0.35, la app avisa cuando hay una versión nueva, la descarga y abre el instalador: solo tienes que confirmar. También puedes buscarla en **Configuración → Sistema**.
+
 En un Fire TV, o desde un ordenador, también puedes instalarlo por ADB:
 
 ```bash
 adb connect <IP_DEL_TELEVISOR>:5555
-adb install -r TV-Player-Pro-1.0.34.apk
+adb install -r TV-Player-Pro-<VERSION>.apk
 ```
 
 ## Control remoto
