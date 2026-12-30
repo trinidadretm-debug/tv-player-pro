@@ -2985,3 +2985,178 @@ http://200.59.191.177:8000/play/a0mi/index.m3u8
 http://201.207.54.159:8000/play/a0dg/index.m3u8
 #EXTINF:-1 tvg-id="TeleAntillas.dr" group-title="República Dominicana",Teleantillas
 https://canalesdominicanos.live/s.php?c=010&f=stream.m3u8
+#EXTINF:-1 tvg-id="Girovisual.cl@SD" group-title="Canales Latino",Girovisual
+https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8
+#EXTINF:-1 tvg-id="PalMundoFM.cl@SD" group-title="Canales Latino",PalMundo FM
+https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
+#EXTINF:-1 tvg-id="Canal7.dr" group-title="República Dominicana",Antena Latina (Antena 7 HD)
+https://d1jagpxpm5efql.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 tvg-id="ColimdoTV.do@SD" group-title="República Dominicana",ColimdoT TV HD
+https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
+#EXTINF:-1 tvg-id="MegaVisionTV.do@SD" group-title="República Dominicana",Megavisión TV
+https://server2grupocam.com/megavision/MV/playlist.m3u8
+#EXTINF:-1 tvg-id="VTVCanal32.do@SD" group-title="República Dominicana",VTV Canal 32 HD
+https://edge.livestreaminggroup.info/vtv32live/index.m3u8
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD" group-title="Canales Latino",TL+ Santa Ana
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="VisionSur.pe@SD" group-title="Canales Latino",Vision Sur
+https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us" group-title="Estados Unidos",ABC
+https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ABC.us" group-title="Estados Unidos",ABC
+https://amg01438-amg01438c3-vizio-us-10813.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AFV.us" group-title="Estados Unidos",AFV
+https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="ALLBLKGems.us" group-title="Estados Unidos",ALLBLK Gems
+https://amc-allblk-gems-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AllRealitybyWEtv.us" group-title="Estados Unidos",All Reality by WE tv
+https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AmazonicaTV.pe@SD" group-title="Canales Latino",Amazonica TV
+https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
+#EXTINF:-1 tvg-id="BBCDrama.uk" group-title="United Kingdom",BBC Drama
+https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergHT.tr" group-title="Turkiye",Bloomberg HT
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
+#EXTINF:-1 tvg-id="CCTVPlus1.cn" group-title="China",CCTV+ 1
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel13.il" group-title="Israel",Channel 13
+https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
+#EXTINF:-1 tvg-id="CineFriki.es" group-title="España",Cine Friki
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#EXTINF:-1 tvg-id="ETVManisa.tr" group-title="Turkiye",ETV Manisa
+https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="Fox.us" group-title="Estados Unidos",Fox
+https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="FunRoads.us" group-title="Estados Unidos",Fun Roads
+https://www.funroads-hls1.com/funroads.m3u8
+#EXTINF:-1 tvg-id="GODTV.uk" group-title="United Kingdom",GOD TV
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
+#EXTINF:-1 tvg-id="GODTV.uk" group-title="United Kingdom",GOD TV
+https://ott.god.tv/live/us/master.m3u8
+#EXTINF:-1 tvg-id="GritXtra.us" group-title="Estados Unidos",Grit Xtra
+https://wurlewscripps.global.transmit.live/hls/68f6af393617a3dcae3e8c17/v1/scripps_gritxtra_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="IONTV.us" group-title="Estados Unidos",ION TV
+https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="KappaTV.in" group-title="India",Kappa TV
+https://cdn.pishow.tv/ott/live/1123/master.m3u8
+#EXTINF:-1 tvg-id="NBC.us" group-title="Estados Unidos",NBC
+https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us" group-title="Estados Unidos",NBC
+https://amg01438-amg01438c15-vizio-us-10864.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NBC.us" group-title="Estados Unidos",NBC
+https://amg01438-amg01438c17-vizio-us-10900.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RPPTV.pe" group-title="Perú",RPP TV
+https://redirector.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SAT1Gold.de" group-title="Germany",SAT.1 Gold
+https://s5.hopslan.com/SAT1GOLD0/index.m3u8
+#EXTINF:-1 tvg-id="StingrayHitList.ca" group-title="Canada",Stingray Hit List
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883054
+#EXTINF:-1 tvg-id="StingrayHitList.ca" group-title="Canada",Stingray Hit List
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1388
+#EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us" group-title="Estados Unidos",The Walking Dead Universe
+https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TrueCrime.uk" group-title="United Kingdom",True Crime
+https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="VoATVPersian.us" group-title="Estados Unidos",VoA TV Persian
+https://voaphls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="WIPRTV61.pr@HD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Canales Latino",WIPR-TV 6.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://ott3.streann.com/loadbalancer/services/public/channels-secure/6273ffeae4b037870081ff51/playlist.m3u8
+#EXTINF:-1 tvg-id="ZeeOne.uk" group-title="United Kingdom",Zee One
+https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1kZV9aZWVPbmVfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="MegaTV.py" group-title="Paraguay",Mega TV
+https://ott3.streann.com/loadbalancer/services/public/channels-secure/5e62b96e2cdcfac2dd8885dd/playlist.m3u8
+#EXTINF:-1 tvg-id="CarChase.us" group-title="Estados Unidos",Car Chase
+https://amd-mediator-eolq3tk4la-uk.a.run.app/cbs/map.m3u8?imafw__fw_did=&imafw__fw_is_lat=&imafw__fw_vcid2=&imafw__fw_app_bundle=&imafw__fw_us_privacy=1YNY&am.originUrl=https%3A%2F%2Fdai.google.com%2Flinear%2Fhls%2Fevent%2FRjvF1cd0Qx-65Dz14THpPA%2Fmaster.m3u8&imafw_csid=desktop_web&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&height=1080&ip_addr=187.14.239.54
+#EXTINF:-1 tvg-id="SkaiTV.gr" group-title="Greece",Skai TV
+http://skai-live.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 tvg-id="OneAmericaNewsNetwork.us" group-title="Estados Unidos",One America News Network
+https://oneamericanews-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="StingraySoulStorm.ca" group-title="Canada",Stingray Soul Storm
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1390
+#EXTINF:-1 tvg-id="StingrayClassicRock.ca" group-title="Canada",Stingray Classic Rock
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=1389
+#EXTINF:-1 tvg-id="TVSHiTops.us" group-title="Estados Unidos",TVS Hi Tops
+https://bozztv.com/gusa/gusa-hitops/index.m3u8
+#EXTINF:-1 tvg-id="AlawlaTV.iq" group-title="Iraq",Alawla TV
+https://63b03f7689049.streamlock.net/live/1tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSTravelNetwork.us" group-title="Estados Unidos",TVS Travel Network
+https://bozztv.com/gusa/gusa-tvstravel/index.m3u8
+#EXTINF:-1 tvg-id="TVSTelevisionNetwork.us" group-title="Estados Unidos",TVS Television Network
+https://bozztv.com/gusa/gusa-tvstn/index.m3u8
+#EXTINF:-1 tvg-id="TVSSelectNetwork.us" group-title="Estados Unidos",TVS Select Network
+https://bozztv.com/gusa/gusa-tvsselect/index.m3u8
+#EXTINF:-1 tvg-id="2MMonde.ma" group-title="Morocco",2M Monde
+https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
+#EXTINF:-1 tvg-id="2MMonde.ma" http-referrer="http://www.radio2m.ma/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0" group-title="Morocco",2M Monde
+#EXTVLCOPT:http-referrer=http://www.radio2m.ma/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
+https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8
+#EXTINF:-1 tvg-id="24Horas.es" group-title="España",24 Horas
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-id="24HorasCatalunya.es" group-title="España",24 Horas Catalunya
+https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+#EXTINF:-1 tvg-id="ABC.us" group-title="Estados Unidos",ABC
+https://amg01438-amg01438c4-vizio-us-10920.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ALLBLKGems.us" group-title="Estados Unidos",ALLBLK Gems
+https://wurlrainbowmedia.global.transmit.live/hls/68c49711192b2a4e99da1da0/v1/amc_allblk_gems_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="BounceXL.us" group-title="Estados Unidos",Bounce XL
+https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=E8D95774-6E12-47D2-9FDF-DBE1D1652D26&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=E8D95774-6E12-47D2-9FDF-DBE1D1652D26&ads.n4=content_name&ads.v4=Bounce%20XL&ads.n21=channel_genre&ads.v21=Entertainment&ads.n22=content_livestream&ads.v22=1&ads.n23=channel_ext_id&ads.v23=&ads.n24=channel_brand_id&ads.v24=AMDB013705&ads.n25=gpp&ads.v25=&ads.n26=app_bundle&ads.v26=&ads.n27=network_name&ads.v27=bounce-xl&ads.n28=content_custom_3_param&ads.v28=channel&ads.n29=device_type&ads.v29=&ads.n30=app_store_url&ads.v30=&ads.n31=channel_title&ads.v31=Bounce%20XL&ads.n32=device_model&ads.v32=&ads.n33=ip&ads.v33=187.14.239.54&ads.n34=device_make&ads.v34=&ads.n35=channel_language&ads.v35=en&ads.n36=h&ads.v36=1080&ads.n37=pos&ads.v37=midroll&ads.n38=channel_company_id&ads.v38=AMDP500574&ads.n39=channel_name&ads.v39=Bounce%20XL&ads.n40=app_name&ads.v40=&ads.n41=w&ads.v41=1920&ads.n42=us_privacy&ads.v42=1NYY&ads.n43=channel_id&ads.v43=E8D95774-6E12-47D2-9FDF-DBE1D1652D26&ads.n44=did&ads.v44=&ads.n45=dnt&ads.v45=&ads.n46=content_type&ads.v46=channel&ads.n47=content_custom_1_param&ads.v47=E8D95774-6E12-47D2-9FDF-DBE1D1652D26&ads.n48=content_custom_2_param&ads.v48=AMDB013705&ads.n49=ifa_type&ads.v49=&ads.n50=content_provider&ads.v50=bounce-xl&ads.n51=url&ads.v51=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n52=app_version&ads.v52=0.0.0&ads.n53=channel_corp&ads.v53=ION%20Media%20Networks&ads.n54=channel_rating&ads.v54=TV-PG&ads.n55=cust_devicename&ads.v55=desktop_web&ads.n56=content_producer_name&ads.v56=ION%20Media%20Networks&ads.n57=gpp_sid&ads.v57=&ads.n58=ua&ads.v58=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36
+#EXTINF:-1 tvg-id="CBS.us" group-title="Estados Unidos",CBS
+https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Crime360.us" group-title="Estados Unidos",Crime 360
+https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="DoctorWhoClassic.us" group-title="Estados Unidos",Doctor Who Classic
+https://bbc-classicdrwho-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" group-title="Poland",FILMBOX+ Comedy
+https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" group-title="Poland",FILMBOX+ Hits
+https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusLoveCrime.pl" group-title="Poland",FILMBOX+ Love & Crime
+https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
+#EXTINF:-1 tvg-id="GritXtra.us" group-title="Estados Unidos",Grit Xtra
+https://s11host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config14/playlist.m3u8?ads.cdnhost=s11host3.localnow.api.cms.amdvids.com&ads.playbackid=68C300D2-322E-4106-9A69-0041EFF79B32&ads.n1=rule_id&ads.v1=3DD25AFA-F895-4BAA-9D6D-089AAD5E7187-1781621125&ads.n3=qp_content_id&ads.v3=68C300D2-322E-4106-9A69-0041EFF79B32&ads.n4=content_name&ads.v4=Grit%20Xtra&ads.n21=content_custom_1_param&ads.v21=68C300D2-322E-4106-9A69-0041EFF79B32&ads.n22=content_type&ads.v22=channel&ads.n23=us_privacy&ads.v23=1NYY&ads.n24=did&ads.v24=&ads.n25=channel_language&ads.v25=en&ads.n26=ip&ads.v26=187.14.239.54&ads.n27=channel_id&ads.v27=68C300D2-322E-4106-9A69-0041EFF79B32&ads.n28=channel_genre&ads.v28=Western&ads.n29=h&ads.v29=1080&ads.n30=device_make&ads.v30=&ads.n31=network_name&ads.v31=grit-xtra&ads.n32=gpp_sid&ads.v32=&ads.n33=channel_corp&ads.v33=ION%20Media%20Networks&ads.n34=channel_title&ads.v34=Grit%20Xtra&ads.n35=app_bundle&ads.v35=&ads.n36=gpp&ads.v36=&ads.n37=pos&ads.v37=midroll&ads.n38=content_provider&ads.v38=grit-xtra&ads.n39=dnt&ads.v39=&ads.n40=content_custom_2_param&ads.v40=AMDB013706&ads.n41=content_custom_3_param&ads.v41=channel&ads.n42=device_model&ads.v42=&ads.n43=app_store_url&ads.v43=&ads.n44=ifa_type&ads.v44=&ads.n45=cust_devicename&ads.v45=desktop_web&ads.n46=channel_name&ads.v46=Grit%20Xtra&ads.n47=device_type&ads.v47=&ads.n48=content_producer_name&ads.v48=ION%20Media%20Networks&ads.n49=channel_ext_id&ads.v49=&ads.n50=channel_rating&ads.v50=TV-PG&ads.n51=channel_brand_id&ads.v51=AMDB013706&ads.n52=app_version&ads.v52=0.0.0&ads.n53=url&ads.v53=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n54=channel_company_id&ads.v54=AMDP500574&ads.n55=app_name&ads.v55=&ads.n56=ua&ads.v56=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n57=w&ads.v57=1920&ads.n58=content_livestream&ads.v58=1
+#EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il" group-title="Israel",i24NEWS English World
+https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="La2.es" group-title="España",La 2
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+#EXTINF:-1 tvg-id="NBC.us" group-title="Estados Unidos",NBC
+https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NDRFernsehenInternational.de" group-title="Germany",NDR Fernsehen International
+https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8
+#EXTINF:-1 tvg-id="Portlandia.us" group-title="Estados Unidos",Portlandia
+https://amc-portlandia-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="RTIndia.in" group-title="India",RT India
+https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
+#EXTINF:-1 tvg-id="RVTV.us" group-title="Estados Unidos",RVTV
+https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr" group-title="Turkiye",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="WeatherSpy.us" group-title="Estados Unidos",WeatherSpy
+https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dlYXRoZXJTcHlfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="Mega.cl" group-title="Chile",Mega
+https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TN8.ni" group-title="Nicaragua",TN8
+https://60417ddeaf0d9.streamlock.net/tn8/videotn8/playlist.m3u8
+#EXTINF:-1 tvg-id="Contivision.cl" group-title="Chile",Contivision
+https://unlimited2-cl-isp.dps.live/cm/cm.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Ecuavisa.ec" group-title="Ecuador",Ecuavisa
+https://jireh-4-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Televida.do@SD" group-title="República Dominicana",Televida HD
+https://fox.hostlagarto.com:8081/televida/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="XtraTv.do@HD" group-title="República Dominicana",Xtra Tv HD
+https://mlb.essastream.com:8081/xtratv/index.m3u8
+#EXTINF:-1 tvg-id="TVCancaoNova.br" group-title="Brasil",TV Cancao Nova
+https://5c65286fc6ace.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="VegaTeve.do@SD" group-title="República Dominicana",Vega Teve HD
+https://cloud6.livescast.com:3797/live/vegatevelive.m3u8
+#EXTINF:-1 tvg-id="AmericaTeVe.pr" group-title="Puerto Rico",America TeVe
+https://tgn2.bozztv.com/americateve/americateve1/americateve--1/playlist.m3u8
+#EXTINF:-1 tvg-id="FreeSpeechTV.us" group-title="Estados Unidos",Free Speech TV
+https://edge.fstv-live-linear-channel.top.comcast.net/Content/HLS_HLSv3/Live/channel(b168a609-19c1-2203-ae1d-6b9726f05e67)/index.m3u8
+#EXTINF:-1 tvg-id="JBS.us" group-title="Estados Unidos",JBS
+https://uni8rtmp.tulix.tv/shalomtv-pc/smil:shalomtv.smil/master.m3u8
+#EXTINF:-1 tvg-id="RTVUtrecht.nl" group-title="Netherlands",RTV Utrecht
+http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8
+#EXTINF:-1 tvg-id="BestTV.gr" group-title="Greece",Best TV
+https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8
